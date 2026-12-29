@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>派對遊戲小工具</title>
+  <style>
+    :root {
+      --bg: #fdf6ec;
+      --card: #ffffff;
+      --text: #3d405b;
+      --muted: #7d808f;
+      --border: #eadfd1;
+      --alias: #e07a5f;
+      --words: #3d405b;
+      --spyfall: #4a9d7c;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, sans-serif;
+    }
+
+    body {
+      background-color: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 480px;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      margin-bottom: 8px;
+      letter-spacing: 1px;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 28px;
+    }
+
+    .menu-list {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .game-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      text-decoration: none;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 18px;
+      padding: 20px 22px;
+      color: var(--text);
+      box-shadow: 0 8px 24px rgba(61, 64, 91, 0.06);
+      transition: transform 0.12s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .game-card:active {
+      transform: scale(0.98);
+    }
+
+    .game-card:hover {
+      box-shadow: 0 12px 28px rgba(61, 64, 91, 0.12);
+    }
+
+    .game-info {
+      text-align: left;
+    }
+
+    .game-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    .game-desc {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .badge {
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #fff;
+      padding: 8px 14px;
+      border-radius: 10px;
+      white-space: nowrap;
+      margin-left: 12px;
+    }
+
+    .alias-card:hover { border-color: var(--alias); }
+    .alias-badge { background: var(--alias); }
+
+    .words-card:hover { border-color: var(--words); }
+    .words-badge { background: var(--words); }
+
+    .spyfall-card:hover { border-color: var(--spyfall); }
+    .spyfall-badge { background: var(--spyfall); }
+
+    .footer-note {
+      margin-top: 28px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎲 派對遊戲大廳</h1>
+    <p class="subtitle">點選下方遊戲即可直接開局</p>
+
+    <div class="menu-list">
+      <a class="game-card alias-card" href="https://elinyirou.github.io/ALIAS/">
+        <div class="game-info">
+          <div class="game-title">估估劃劃</div>
+          <div class="game-desc">自訂詞庫・隨機抽題・計時計分</div>
+        </div>
+        <div class="badge alias-badge">開始玩</div>
+      </a>
+
+      <a class="game-card words-card" href="https://elinyirou.github.io/words/">
+        <div class="game-info">
+          <div class="game-title">狼人真言</div>
+          <div class="game-desc">村長出題・先知引導・狼人反殺</div>
+        </div>
+        <div class="badge words-badge">開始玩</div>
+      </a>
+
+      <a class="game-card spyfall-card" href="https://elinyirou.github.io/spyfall/">
+        <div class="game-info">
+          <div class="game-title">Spyfall</div>
+          <div class="game-desc">場所推理・輪流看牌・誰是間諜</div>
+        </div>
+        <div class="badge spyfall-badge">開始玩</div>
+      </a>
+    </div>
+
+    <p class="footer-note">
+      💡 小提醒：若從 IG 限動點開沒有倒數音效，<br />
+      點右上角「在外部瀏覽器開啟」即可正常發聲。
+    </p>
+  </div>
+</body>
+</html>
